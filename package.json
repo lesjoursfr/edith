@@ -33,7 +33,7 @@
 		"stylelint-fix": "stylelint **/*.scss --fix",
 		"prettier-check": "prettier --check .",
 		"prettier-fix": "prettier --write .",
-		"test": "NODE_OPTIONS='--loader=ts-node/esm' mocha",
+		"test": "mocha",
 		"build-esm": "tsc && node assets.js",
 		"build-browser": "webpack --mode production --config ./server/webpack.config.js --progress",
 		"build": "npm run build-esm && npm run build-browser",
@@ -82,7 +82,7 @@
 		"stylelint": "18.0.0",
 		"stylelint-config-standard-scss": "18.0.0",
 		"ts-loader": "9.6.2",
-		"ts-node": "10.9.2",
+		"tsx": "4.23.15",
 		"typescript": "6.0.3",
 		"typescript-eslint": "8.72.0",
 		"webpack": "5.112.2",
@@ -95,8 +95,15 @@
 		"@popperjs/core": "^2.11.8",
 		"codemirror": "^6.0.2"
 	},
+	"allowScripts": {
+		"@parcel/watcher": true,
+		"esbuild": true
+	},
 	"dependenciesMeta": {
 		"@parcel/watcher": {
+			"built": true
+		},
+		"esbuild": {
 			"built": true
 		}
 	},

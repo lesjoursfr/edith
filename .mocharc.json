@@ -1,5 +1,6 @@
 {
 	"extension": ["ts"],
 	"spec": "tests/**/*.spec.ts",
-	"require": "./tests/setup/browser-env.ts"
+	"require": ["./tests/setup/browser-env.ts"],
+	"node-option": ["import=tsx"]
 }
